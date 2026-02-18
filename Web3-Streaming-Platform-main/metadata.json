@@ -1,0 +1,8 @@
+{
+  "name": "StreamChain",
+  "description": "A video streaming platform with blockchain superchats and token launchpad.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
